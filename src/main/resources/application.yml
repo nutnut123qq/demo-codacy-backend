@@ -34,6 +34,9 @@ codacy:
   api:
     url: https://api.codacy.com/v2
     token: ${CODACY_API_TOKEN:}
+    organization-provider: ${CODACY_ORGANIZATION_PROVIDER:gh}
+    username: ${CODACY_USERNAME:}
+    project-name: ${CODACY_PROJECT_NAME:}
 
 # Server Configuration
 server:
